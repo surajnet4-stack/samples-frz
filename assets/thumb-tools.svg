@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Pulse Discord bot sample preview">
+  <defs>
+    <radialGradient id="tg" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2ee6c5" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#2ee6c5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#060709"/>
+  <ellipse cx="400" cy="130" rx="360" ry="230" fill="url(#tg)"/>
+
+  <rect x="190" y="24" width="420" height="54" rx="27" fill="#0e1014" stroke="#22262d" stroke-width="1.5"/>
+  <rect x="214" y="39" width="24" height="24" rx="8" fill="#2ee6c5"/>
+  <path d="M220 51h4l2-5 3 10 2-5h6" fill="none" stroke="#05120f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="250" y="57" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Pulse</text>
+  <rect x="300" y="46" width="42" height="8" rx="4" fill="#343a44"/>
+  <rect x="356" y="46" width="36" height="8" rx="4" fill="#343a44"/>
+  <rect x="500" y="34" width="94" height="34" rx="17" fill="#2ee6c5"/>
+  <text x="547" y="56" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#04120f" text-anchor="middle">Add Pulse</text>
+
+  <text x="400" y="160" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.8" fill="#ffffff" text-anchor="middle">Your Discord server,</text>
+  <text x="400" y="210" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.8" fill="#2ee6c5" text-anchor="middle">on autopilot.</text>
+  <rect x="270" y="234" width="260" height="10" rx="5" fill="#262b33"/>
+  <rect x="308" y="254" width="184" height="10" rx="5" fill="#1f232a"/>
+
+  <rect x="238" y="288" width="152" height="46" rx="23" fill="#2ee6c5"/>
+  <text x="314" y="317" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#04120f" text-anchor="middle">Get Pulse</text>
+  <rect x="402" y="288" width="160" height="46" rx="23" fill="none" stroke="#343a44" stroke-width="1.5"/>
+  <text x="482" y="317" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">See what it does</text>
+
+  <!-- chat window -->
+  <rect x="176" y="362" width="448" height="238" rx="18" fill="#0d0f13" stroke="#20242b" stroke-width="1.5"/>
+  <path d="M194 362h76v238h-58a18 18 0 0 1-18-18z" fill="#0a0c0f"/>
+  <line x1="270" y1="362" x2="270" y2="600" stroke="#20242b" stroke-width="1.5"/>
+  <circle cx="204" cy="384" r="5" fill="#2ee6c5"/>
+  <rect x="216" y="380" width="40" height="8" rx="4" fill="#3b414b"/>
+  <rect x="190" y="408" width="62" height="20" rx="7" fill="#1c2630"/>
+  <rect x="200" y="414" width="42" height="8" rx="4" fill="#7c8794"/>
+  <rect x="190" y="436" width="54" height="8" rx="4" fill="#343a44"/>
+  <rect x="190" y="456" width="46" height="8" rx="4" fill="#343a44"/>
+  <rect x="190" y="476" width="58" height="8" rx="4" fill="#343a44"/>
+
+  <circle cx="298" cy="396" r="15" fill="#2ee6c5"/>
+  <path d="M291 396h4l2-4 2 8 2-4h6" fill="none" stroke="#04120f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="322" y="394" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">Pulse</text>
+  <rect x="366" y="383" width="30" height="15" rx="4" fill="#2ee6c5" fill-opacity=".18"/>
+  <text x="381" y="394" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="700" fill="#2ee6c5" text-anchor="middle">BOT</text>
+  <rect x="322" y="408" width="222" height="10" rx="5" fill="#2a2f37"/>
+
+  <rect x="322" y="430" width="282" height="78" rx="10" fill="#14171c"/>
+  <rect x="322" y="430" width="4" height="78" rx="2" fill="#2ee6c5"/>
+  <rect x="342" y="446" width="112" height="9" rx="4.5" fill="#ffffff" fill-opacity=".8"/>
+  <rect x="342" y="466" width="228" height="8" rx="4" fill="#343a44"/>
+  <rect x="342" y="482" width="182" height="8" rx="4" fill="#343a44"/>
+
+  <rect x="322" y="522" width="282" height="42" rx="21" fill="#0a0c0f" stroke="#262b33" stroke-width="1.5"/>
+  <rect x="340" y="538" width="150" height="9" rx="4.5" fill="#2a2f37"/>
+  <circle cx="586" cy="543" r="13" fill="#2ee6c5" fill-opacity=".2"/>
+  <path d="M586 539v8m-4-4l4-4 4 4" fill="none" stroke="#2ee6c5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

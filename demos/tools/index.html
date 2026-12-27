@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pulse — Discord bot &amp; automations sample | Samples.frz</title>
+  <meta name="description" content="Sample demo of Pulse, a Discord bot by Frz (4VILL LABS). Welcomes members, answers common questions and posts reminders.">
+  <meta name="theme-color" content="#060709">
+  <link rel="icon" type="image/svg+xml" href="../../assets/mark.svg">
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top">
+    <div class="wrap">
+      <div class="nav">
+        <a class="logo" href="#top" aria-label="Pulse">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg>
+          </span>
+          Pulse
+        </a>
+        <nav class="nav-links" aria-label="Page sections">
+          <a href="#features">What it does</a>
+          <a href="#commands">Commands</a>
+          <a href="#setup">Setup</a>
+        </nav>
+        <span class="sample-pill"><i></i>Sample demo</span>
+        <a class="btn btn-primary btn-sm" href="mailto:suraj.net4@gmail.com?subject=Pulse%20for%20my%20Discord%20server&amp;body=Hi%20Frz%2C%20I%20saw%20Pulse%20on%20Samples.frz.%0A%0AMy%20server%3A%20">Get Pulse</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-in">
+        <p class="eyebrow rise" style="--i:0"><i></i>Discord bot · Built by 4VILL LABS</p>
+        <h1 class="rise" style="--i:1">Your Discord server, <em>on autopilot.</em></h1>
+        <p class="lede rise" style="--i:2">Pulse greets new members, answers common questions and posts reminders. Set it up once and leave it running.</p>
+        <div class="cta-row rise" style="--i:3">
+          <a class="btn btn-primary btn-lg" href="mailto:suraj.net4@gmail.com?subject=Pulse%20for%20my%20Discord%20server&amp;body=Hi%20Frz%2C%20I%20saw%20Pulse%20on%20Samples.frz.%0A%0AMy%20server%3A%20">
+            Get Pulse for your server
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#features">See what it does</a>
+        </div>
+        <p class="hero-note rise" style="--i:4">One bot. Five jobs. Setup takes three steps.</p>
+
+        <!-- Discord-style chat window -->
+        <div class="chat rise" style="--i:5" aria-label="Sample of Pulse answering a member in a Discord server">
+          <div class="chat-bar">
+            <i></i><i></i><i></i>
+            <span class="chat-title">Pulse in your server · live preview</span>
+          </div>
+          <div class="chat-body">
+            <div class="rail" aria-hidden="true">
+              <span class="rail-ico is-on">P</span>
+              <span class="rail-ico">S</span>
+              <span class="rail-ico">+</span>
+            </div>
+            <div class="chans" aria-hidden="true">
+              <p class="chan-group">Text channels</p>
+              <p class="chan"># welcome</p>
+              <p class="chan is-on"># help</p>
+              <p class="chan"># announcements</p>
+              <p class="chan"># rules</p>
+              <p class="chan-group">Voice</p>
+              <p class="chan">Lounge</p>
+            </div>
+            <div class="stream">
+              <div class="stream-head">
+                <b># help</b>
+                <span>Ask anything. Pulse answers common questions.</span>
+              </div>
+
+              <div class="msg">
+                <span class="msg-av av-u" aria-hidden="true">P</span>
+                <div class="msg-body">
+                  <p class="msg-name">Priya <em>Today at 6:12 PM</em></p>
+                  <p class="msg-text">How do I get the role for the Saturday event?</p>
+                </div>
+              </div>
+
+              <div class="msg">
+                <span class="msg-av av-b" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg></span>
+                <div class="msg-body">
+                  <p class="msg-name">Pulse <span class="tag-bot">BOT</span> <em>Today at 6:12 PM</em></p>
+                  <p class="msg-text">Open the role menu in <b>#rules</b> and tap <b>Event roles</b>. You get the role right away.</p>
+                  <div class="embed">
+                    <p class="embed-title">Role menu</p>
+                    <p class="embed-desc">Pick the roles you want. Tap again to remove one.</p>
+                    <div class="embed-btns">
+                      <span>Event roles</span>
+                      <span>Announcements</span>
+                      <span>Game night</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="chat-input" aria-hidden="true">Message #help</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="facts">
+          <div class="facts-grid">
+            <div class="fact"><b>5 jobs</b><span>Welcome, answers, roles, reminders, clean chat</span></div>
+            <div class="fact"><b>1 invite</b><span>Add Pulse to a server in one step</span></div>
+            <div class="fact"><b>24/7</b><span>Stays online while your server is active</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="sec" id="features">
+      <div class="wrap">
+        <div class="sec-head center">
+          <p class="eyebrow"><i></i>What Pulse does</p>
+          <h2>Five jobs off your plate.</h2>
+          <p>Each job is one simple command. No dashboard to learn. Pulse lives inside Discord.</p>
+        </div>
+
+        <div class="features">
+          <article class="feature">
+            <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12c2 0 2-4 4-4s2 8 4 8 2-8 4-8 2 4 4 4"/></svg></span>
+            <h3>Welcome new members</h3>
+            <p>Pulse greets each new member in your welcome channel with a short card and the first steps to take.</p>
+          </article>
+          <article class="feature">
+            <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.6 2.6 0 1 1 3.6 2.4c-.7.3-1.1.9-1.1 1.6M12 17h.01"/></svg></span>
+            <h3>Answers common questions</h3>
+            <p>Save your usual answers once. Pulse replies when someone asks about timings, rules or prices.</p>
+          </article>
+          <article class="feature">
+            <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12V4h8l9 9-8 8-9-9z"/><circle cx="7.5" cy="8.5" r="1.4"/></svg></span>
+            <h3>Role menu with buttons</h3>
+            <p>Members pick their own roles. You do not need to be online to give them out.</p>
+          </article>
+          <article class="feature">
+            <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+            <h3>Reminders at set times</h3>
+            <p>Event nights, weekly check-ins, class timings. Pulse posts the message when the time comes.</p>
+          </article>
+          <article class="feature">
+            <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2.2 2.2L15.2 10"/></svg></span>
+            <h3>Clean, calm chat</h3>
+            <p>Blocks invite links and words you list. Slows down spam when many messages land at once.</p>
+          </article>
+          <article class="feature">
+            <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 1 1 12 0v5l2 2H4zM10 21h4"/></svg></span>
+            <h3>Notes for your staff</h3>
+            <p>Pulse posts a short note in your staff channel when someone joins, leaves or asks for help.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Commands -->
+    <section class="sec" id="commands">
+      <div class="wrap">
+        <div class="sec-head center">
+          <p class="eyebrow"><i></i>Commands</p>
+          <h2>Type a command. It is done.</h2>
+        </div>
+
+        <div class="cmd-window">
+          <div class="cmd-head">
+            <b>Pulse commands</b>
+            <span>works in any channel</span>
+            <kbd>/</kbd>
+          </div>
+          <div class="cmd-row is-on">
+            <span class="cmd">/welcome set #channel</span>
+            <span class="cmd-desc">Choose where Pulse greets new members.</span>
+            <span class="cmd-tag">Setup</span>
+          </div>
+          <div class="cmd-row">
+            <span class="cmd">/faq add question | answer</span>
+            <span class="cmd-desc">Save an answer. Pulse gives it when someone asks.</span>
+            <span class="cmd-tag">Setup</span>
+          </div>
+          <div class="cmd-row">
+            <span class="cmd">/rolemenu create</span>
+            <span class="cmd-desc">Post a row of buttons so members pick their own roles.</span>
+            <span class="cmd-tag">Setup</span>
+          </div>
+          <div class="cmd-row">
+            <span class="cmd">/remind 7pm | message</span>
+            <span class="cmd-desc">Post a reminder in this channel at a set time.</span>
+            <span class="cmd-tag">Daily</span>
+          </div>
+          <div class="cmd-row">
+            <span class="cmd">/filter add</span>
+            <span class="cmd-desc">Block invite links or words you do not want in chat.</span>
+            <span class="cmd-tag">Safety</span>
+          </div>
+          <div class="cmd-row">
+            <span class="cmd">/welcome preview</span>
+            <span class="cmd-desc">See the greeting card before it goes live.</span>
+            <span class="cmd-tag">Test</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Setup -->
+    <section class="sec" id="setup">
+      <div class="wrap">
+        <div class="sec-head center">
+          <p class="eyebrow"><i></i>Setup</p>
+          <h2>Three steps. Then it runs.</h2>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">1</span>
+            <h3>Invite Pulse.</h3>
+            <p>Add Pulse to your server with the invite link. Pick the permissions it needs.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">2</span>
+            <h3>Pick your channels.</h3>
+            <p>Tell Pulse where to welcome, where to answer and where to post notes.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">3</span>
+            <h3>Done.</h3>
+            <p>Pulse takes over the routine. You can change any setting with one command.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- More work -->
+    <section class="sec">
+      <div class="wrap">
+        <div class="more">
+          <div>
+            <p class="eyebrow"><i></i>More than bots</p>
+            <h2>If a task repeats every day, it can run by itself.</h2>
+            <p>Bots are one part of my work. I also build shop billing apps, website tools and simple automations for small businesses.</p>
+          </div>
+          <div class="chips">
+            <span>Discord bots</span>
+            <span>Shop billing apps</span>
+            <span>Website tools</span>
+            <span>Google Sheets automations</span>
+            <span>WhatsApp alerts</span>
+            <span>Website forms</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-wrap">
+      <div class="wrap">
+        <div class="cta-band">
+          <h2>Put Pulse on your server.</h2>
+          <p>Tell me about your server and the work that eats your time. I will set Pulse up for you.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="mailto:suraj.net4@gmail.com?subject=Pulse%20for%20my%20Discord%20server&amp;body=Hi%20Frz%2C%20I%20saw%20Pulse%20on%20Samples.frz.%0A%0AMy%20server%3A%20">
+              Ask about Pulse
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-row">
+        <a class="foot-back" href="../../index.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          Back to Samples.frz
+        </a>
+        <span class="foot-credit">Made by Frz · 4VILL LABS</span>
+      </div>
+      <p class="sample-note"><i></i>Sample demo. Pulse is a sample bot by Frz (4VILL LABS). The chat above is a preview. No bot is invited from this page.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BillBook — Shop billing app sample | Samples.frz</title>
+  <meta name="description" content="Sample demo of BillBook, a shop billing app by Frz (4VILL LABS). Add products, show a UPI QR and send the bill on WhatsApp. Works offline.">
+  <meta name="theme-color" content="#f6f6f3">
+  <link rel="icon" type="image/svg+xml" href="../../assets/mark.svg">
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="logo" href="#top" aria-label="BillBook">
+        <span class="logo-mark" aria-hidden="true">₹</span>
+        BillBook
+      </a>
+      <span class="sample-pill"><i></i>Sample demo</span>
+      <a class="btn btn-primary btn-sm" href="mailto:suraj.net4@gmail.com?subject=BillBook%20for%20my%20shop&amp;body=Hi%20Frz%2C%20I%20saw%20BillBook%20on%20Samples.frz.%0A%0AMy%20shop%3A%20">Get this for your shop</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-copy">
+          <p class="eyebrow rise" style="--i:0"><i></i>Shop billing app · Works offline</p>
+          <h1 class="rise" style="--i:1">Billing that works <em>without internet.</em></h1>
+          <p class="lede rise" style="--i:2">Add products, show a UPI QR and send the bill on WhatsApp. This one is live. Try it below with sample products.</p>
+          <div class="cta-row rise" style="--i:3">
+            <a class="btn btn-primary btn-lg" href="mailto:suraj.net4@gmail.com?subject=BillBook%20for%20my%20shop&amp;body=Hi%20Frz%2C%20I%20saw%20BillBook%20on%20Samples.frz.%0A%0AMy%20shop%3A%20">
+              Get this for your shop
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#app">Try the app</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- App -->
+    <section class="app-wrap" id="app">
+      <div class="wrap">
+        <div class="app" aria-label="BillBook sample app">
+          <div class="app-bar">
+            <i></i><i></i><i></i>
+            <span class="app-url">billbook / new bill</span>
+            <span class="net" id="netPill">Offline ready</span>
+          </div>
+
+          <noscript>
+            <p class="noscript">This sample app needs JavaScript to run. Turn it on, then reload the page.</p>
+          </noscript>
+
+          <div class="app-body">
+            <!-- Product window -->
+            <div class="products">
+              <div class="panel-head">
+                <h2>Products</h2>
+                <span>Tap a product to add it</span>
+              </div>
+              <div class="prod-list" id="productList"></div>
+              <p class="app-note">Sample product list for a kirana shop. Your shop gets its own list and prices.</p>
+            </div>
+
+            <!-- Bill -->
+            <div class="bill">
+              <div class="bill-head">
+                <div>
+                  <h2 id="billNo">Bill #1024</h2>
+                  <p class="bill-shop" id="billShop">Shree Ganesh Kirana (sample shop) · <span id="billDate"></span></p>
+                </div>
+                <button class="btn-reset" id="newBill" type="button">New bill</button>
+              </div>
+
+              <div class="bill-items" id="billItems" aria-live="polite"></div>
+
+              <div class="total">
+                <span>Total</span>
+                <b id="billTotal">₹0</b>
+              </div>
+
+              <div class="bill-actions">
+                <button class="btn btn-primary btn-block" id="qrBtn" type="button">
+                  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2v2h-2zM14 18h2v2h-2zM18 18h2v2h-2z"/></svg>
+                  Show UPI QR
+                </button>
+                <button class="btn btn-ghost btn-block" id="waBtn" type="button">
+                  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20l1.2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>
+                  Send bill on WhatsApp
+                </button>
+              </div>
+
+              <p class="status" id="status" role="status" aria-live="polite"></p>
+
+              <div class="qr-panel" id="qrPanel">
+                <div class="qr-box" id="qrBox" aria-label="Sample UPI QR code"></div>
+                <div class="qr-info">
+                  <p class="qr-title" id="qrAmount">Scan to pay</p>
+                  <p class="qr-upi" id="qrUpi">billbook.sample@upi</p>
+                  <p class="qr-note">Sample UPI ID. This is a demo. No real money moves.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="app-caption">BillBook sample · Your cart and bill number stay on this phone. Nothing is sent to a server.</p>
+      </div>
+    </section>
+
+    <!-- Steps -->
+    <section class="sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow"><i></i>How it works</p>
+          <h2>Three taps to a paid bill.</h2>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">1</span>
+            <h3>Tap the products.</h3>
+            <p>The bill adds them with your prices. Change the quantity in one tap.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">2</span>
+            <h3>Show the UPI QR.</h3>
+            <p>The QR carries the exact amount. The customer scans with any UPI app.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">3</span>
+            <h3>Send it on WhatsApp.</h3>
+            <p>One tap opens WhatsApp with the full bill typed out for the customer.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow"><i></i>What you get</p>
+          <h2>Built for a busy counter.</h2>
+        </div>
+        <div class="features">
+          <div class="feature">
+            <h3>Works offline</h3>
+            <p>Open it once. It keeps working when the internet drops. No server, no waiting.</p>
+          </div>
+          <div class="feature">
+            <h3>UPI QR on every bill</h3>
+            <p>The QR carries the bill amount and your shop name. The customer scans and pays.</p>
+          </div>
+          <div class="feature">
+            <h3>WhatsApp bill</h3>
+            <p>One tap opens WhatsApp with the items, the total and your UPI ID.</p>
+          </div>
+          <div class="feature">
+            <h3>Your price list</h3>
+            <p>Products and prices are saved on the phone. No typing names again and again.</p>
+          </div>
+          <div class="feature">
+            <h3>Bill numbers in order</h3>
+            <p>Every new bill gets the next number. Press "New bill" to start the next sale.</p>
+          </div>
+          <div class="feature">
+            <h3>No login. No app store.</h3>
+            <p>It opens in the phone browser. Add it to the home screen like an app.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-wrap">
+      <div class="wrap">
+        <div class="cta-band">
+          <h2>Want BillBook for your shop?</h2>
+          <p>Your shop name, your products, your UPI ID. I build it for you. Message me for a quote.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="mailto:suraj.net4@gmail.com?subject=BillBook%20for%20my%20shop&amp;body=Hi%20Frz%2C%20I%20saw%20BillBook%20on%20Samples.frz.%0A%0AMy%20shop%3A%20">
+              Ask for BillBook
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-row">
+        <a class="foot-back" href="../../index.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          Back to Samples.frz
+        </a>
+        <span class="foot-credit">Made by Frz · 4VILL LABS</span>
+      </div>
+      <p class="sample-note"><i></i>Sample demo. BillBook is a sample app by Frz (4VILL LABS). The shop name, prices and UPI ID are placeholders. No real payment is taken.</p>
+    </div>
+  </footer>
+
+  <script src="qrcode.min.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
