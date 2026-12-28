@@ -16,16 +16,16 @@
   <circle cx="61" cy="47" r="7" fill="#2ee6c5"/>
   <text x="90" y="54" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="#0d1b1a">Northline Dental</text>
   <rect x="628" y="29" width="128" height="38" rx="19" fill="#0d1b1a"/>
-  <text x="692" y="53" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="middle">Book now</text>
+  <text x="692" y="53" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="middle">Email Frz</text>
 
   <text x="44" y="152" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-1.6" fill="#0d1b1a">Dental care for your</text>
   <text x="44" y="200" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-1.6" fill="#0b8f7a">whole family.</text>
   <rect x="44" y="224" width="330" height="10" rx="5" fill="#c3d5d1"/>
   <rect x="44" y="244" width="244" height="10" rx="5" fill="#d3e1de"/>
-  <rect x="44" y="276" width="186" height="48" rx="24" fill="#0b8f7a"/>
-  <text x="137" y="306" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">Book on WhatsApp</text>
-  <rect x="244" y="276" width="128" height="48" rx="24" fill="none" stroke="#0d1b1a" stroke-opacity=".22" stroke-width="1.5"/>
-  <text x="308" y="306" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0d1b1a" text-anchor="middle">Call clinic</text>
+  <rect x="44" y="276" width="112" height="48" rx="24" fill="#0b8f7a"/>
+  <text x="100" y="306" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">Email Frz</text>
+  <rect x="170" y="276" width="136" height="48" rx="24" fill="none" stroke="#0d1b1a" stroke-opacity=".22" stroke-width="1.5"/>
+  <text x="238" y="306" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0d1b1a" text-anchor="middle">See services</text>
 
   <!-- appointment card -->
   <rect x="468" y="112" width="290" height="236" rx="20" fill="#ffffff" stroke="#d6e5e1" stroke-width="1.5"/>
